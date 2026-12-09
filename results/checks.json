@@ -1,0 +1,58 @@
+{
+  "sobel_max_abs_diff_vs_cv2": 0.0,
+  "harris_box_max_diff_relative_to_max_R_vs_cv2_cornerHarris": 2.04698341067861e-07,
+  "descriptor_max_change_under_1.7I_plus_40": 2.020605904817785e-14,
+  "fig02_matching_example": {
+    "keypoints": [
+      116,
+      111
+    ],
+    "nearest neighbour only": {
+      "matches": 116,
+      "correct": 60
+    },
+    "+ ratio test (0.8)": {
+      "matches": 65,
+      "correct": 60
+    },
+    "+ ratio test + mutual check": {
+      "matches": 62,
+      "correct": 60
+    }
+  },
+  "fig03_ransac_example": {
+    "raw_matches": 116,
+    "truly_correct": 60,
+    "ransac_inliers": 61,
+    "inliers_that_are_correct": 60,
+    "corner_error_px": 0.9134639816881736,
+    "samples_drawn": 72
+  },
+  "dlt_vs_cv2_findHomography_method0": {
+    "trials": 100,
+    "median_corner_difference_px": 0.03492141306599699,
+    "max_corner_difference_px": 0.13159562224059002,
+    "mean_reprojection_error_ratio_ours_over_cv2_median": 1.000171812512541,
+    "mean_reprojection_error_ratio_ours_over_cv2_max": 1.0019934749741999
+  },
+  "warp_vs_cv2_warpPerspective": {
+    "pixels": 236690,
+    "float32_input": {
+      "mean_abs_diff": 2.9701920067077722e-06,
+      "max_abs_diff": 2.0329612652858486e-05
+    },
+    "uint8_input": {
+      "mean_abs_diff": 0.22637859941014893,
+      "max_abs_diff": 0.5014426849874667,
+      "fraction_within_1_grey_level": 1.0
+    }
+  },
+  "fig07_synthetic_panorama": {
+    "estimated_H_psnr_db": 25.37373149143147,
+    "true_H_psnr_db": 34.0674097221769,
+    "corner_error_px": [
+      2.98840679720413,
+      2.0527867950607823
+    ]
+  }
+}

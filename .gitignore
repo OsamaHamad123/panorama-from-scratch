@@ -1,0 +1,10 @@
+data/*
+!data/real/
+data/real/*
+!data/real/README.md
+__pycache__/
+*.pyc
+.venv*/
+.pytest_cache/
+results/experiments.log
+NOTES_ar.md

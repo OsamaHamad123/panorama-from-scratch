@@ -1,0 +1,1708 @@
+{
+  "point_level": {
+    "trials": 100,
+    "success_px": 3.0,
+    "noise_sweep_median_corner_error": {
+      "0.25": {
+        "dlt_unnormalised": 0.1711659316397263,
+        "dlt_normalised": 0.17141702425825678,
+        "cv2_least_squares": 0.1672565223654573
+      },
+      "0.5": {
+        "dlt_unnormalised": 0.3278339265496166,
+        "dlt_normalised": 0.3325992615272477,
+        "cv2_least_squares": 0.3344525575715417
+      },
+      "1.0": {
+        "dlt_unnormalised": 0.6917759182049642,
+        "dlt_normalised": 0.6631545921171413,
+        "cv2_least_squares": 0.636737380000883
+      },
+      "2.0": {
+        "dlt_unnormalised": 1.581584343915877,
+        "dlt_normalised": 1.423673455087347,
+        "cv2_least_squares": 1.449488295084079
+      },
+      "4.0": {
+        "dlt_unnormalised": 3.674708461527457,
+        "dlt_normalised": 2.776814368471104,
+        "cv2_least_squares": 2.688556545325346
+      }
+    },
+    "condition_number_AtA": {
+      "unnormalised": 5438841641949573.0,
+      "normalised": 491678.0401254835
+    },
+    "outlier_sweep": {
+      "0.0": {
+        "dlt_all_points": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.3163847240178187,
+          "median_error_success": 0.3163847240178187,
+          "mean_error_success": 0.32440925976873025
+        },
+        "ours_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.31922623859839844,
+          "median_error_success": 0.31922623859839844,
+          "mean_error_success": 0.34474115949141537
+        },
+        "cv2_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.6737773683295312,
+          "median_error_success": 0.6737773683295312,
+          "mean_error_success": 0.7043317130690707
+        },
+        "ours_inlier_precision_mean": 1.0,
+        "ours_inlier_recall_mean": 0.9872999999999998,
+        "ours_samples_median": 10.0,
+        "samples_formula_at_true_ratio": 1,
+        "ours_time_ms_median": 10.422499999549473,
+        "cv2_time_ms_median": 0.52620000042225
+      },
+      "0.2": {
+        "dlt_all_points": {
+          "n": 100,
+          "success_rate": 0.0,
+          "median_error_all": 59.28700204209255,
+          "median_error_success": null,
+          "mean_error_success": null
+        },
+        "ours_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.36877732888144854,
+          "median_error_success": 0.36877732888144854,
+          "mean_error_success": 0.3827972077827084
+        },
+        "cv2_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.6019206961185567,
+          "median_error_success": 0.6019206961185567,
+          "mean_error_success": 0.636734642147021
+        },
+        "ours_inlier_precision_mean": 0.9999375,
+        "ours_inlier_recall_mean": 0.9901875000000001,
+        "ours_samples_median": 25.0,
+        "samples_formula_at_true_ratio": 11,
+        "ours_time_ms_median": 15.978499999619089,
+        "cv2_time_ms_median": 0.9750999997777399
+      },
+      "0.4": {
+        "dlt_all_points": {
+          "n": 100,
+          "success_rate": 0.0,
+          "median_error_all": 157.5620044551384,
+          "median_error_success": null,
+          "mean_error_success": null
+        },
+        "ours_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.41835580538587147,
+          "median_error_success": 0.41835580538587147,
+          "mean_error_success": 0.45484594211713736
+        },
+        "cv2_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.6027809899039265,
+          "median_error_success": 0.6027809899039265,
+          "mean_error_success": 0.6628443743799878
+        },
+        "ours_inlier_precision_mean": 1.0,
+        "ours_inlier_recall_mean": 0.98725,
+        "ours_samples_median": 83.0,
+        "samples_formula_at_true_ratio": 39,
+        "ours_time_ms_median": 32.58594999988418,
+        "cv2_time_ms_median": 2.5505000003249734
+      },
+      "0.6": {
+        "dlt_all_points": {
+          "n": 100,
+          "success_rate": 0.0,
+          "median_error_all": 508.2653685570722,
+          "median_error_success": null,
+          "mean_error_success": null
+        },
+        "ours_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.5572004874280444,
+          "median_error_success": 0.5572004874280444,
+          "mean_error_success": 0.5809735762053185
+        },
+        "cv2_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.7075685110852188,
+          "median_error_success": 0.7075685110852188,
+          "mean_error_success": 0.7457766643300235
+        },
+        "ours_inlier_precision_mean": 0.9998765432098766,
+        "ours_inlier_recall_mean": 0.9882499999999999,
+        "ours_samples_median": 419.0,
+        "samples_formula_at_true_ratio": 205,
+        "ours_time_ms_median": 113.09679999976652,
+        "cv2_time_ms_median": 9.852999999566237
+      },
+      "0.7": {
+        "dlt_all_points": {
+          "n": 100,
+          "success_rate": 0.0,
+          "median_error_all": 630.8178879181,
+          "median_error_success": null,
+          "mean_error_success": null
+        },
+        "ours_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.6152923283224869,
+          "median_error_success": 0.6152923283224869,
+          "mean_error_success": 0.6439550111971165
+        },
+        "cv2_ransac": {
+          "n": 100,
+          "success_rate": 1.0,
+          "median_error_all": 0.7005156218466995,
+          "median_error_success": 0.7005156218466995,
+          "mean_error_success": 0.730687785462267
+        },
+        "ours_inlier_precision_mean": 0.9995054644808744,
+        "ours_inlier_recall_mean": 0.9878333333333333,
+        "ours_samples_median": 1468.0,
+        "samples_formula_at_true_ratio": 652,
+        "ours_time_ms_median": 407.28799999942567,
+        "cv2_time_ms_median": 34.18314999998984
+      },
+      "0.8": {
+        "dlt_all_points": {
+          "n": 100,
+          "success_rate": 0.0,
+          "median_error_all": 650.4973366972613,
+          "median_error_success": null,
+          "mean_error_success": null
+        },
+        "ours_ransac": {
+          "n": 100,
+          "success_rate": 0.96,
+          "median_error_all": 0.8177768310157503,
+          "median_error_success": 0.8021060043438959,
+          "mean_error_success": 0.8391230899658279
+        },
+        "cv2_ransac": {
+          "n": 100,
+          "success_rate": 0.96,
+          "median_error_all": 1.055881985092289,
+          "median_error_success": 1.0338437145977692,
+          "mean_error_success": 1.1888009052149893
+        },
+        "ours_inlier_precision_mean": 0.9969233747282529,
+        "ours_inlier_recall_mean": 0.9612499999999997,
+        "ours_samples_median": 5000.0,
+        "samples_formula_at_true_ratio": 3309,
+        "ours_time_ms_median": 1287.0050499996069,
+        "cv2_time_ms_median": 70.68200000048819
+      }
+    }
+  },
+  "image_level": {
+    "images": [
+      "astronaut",
+      "coffee",
+      "rocket",
+      "hubble_deep_field",
+      "immunohistochemistry",
+      "camera"
+    ],
+    "seeds_per_image": 10,
+    "view_size": 256,
+    "success_px": 3.0,
+    "base_condition": {
+      "overlap": 0.7,
+      "rho": 16.0,
+      "noise_sigma": 0.0,
+      "rotation_deg": 0.0
+    },
+    "baseline": {
+      "ours": {
+        "n": 60,
+        "success_rate": 0.9333333333333333,
+        "median_error_all": 0.3239965695598598,
+        "median_error_success": 0.3130747709952155,
+        "mean_error_success": 0.4248126787892642,
+        "median_matches": 53.5,
+        "mean_match_precision": 0.9697770796437765,
+        "median_ransac_inlier_ratio": 0.9813657407407408,
+        "median_time_ms": 84.16110000052868,
+        "success_by_image": {
+          "astronaut": 1.0,
+          "coffee": 1.0,
+          "rocket": 0.6,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 1.0
+        }
+      },
+      "ours_oriented": {
+        "n": 60,
+        "success_rate": 0.9333333333333333,
+        "median_error_all": 0.3636278727561143,
+        "median_error_success": 0.3238755785150051,
+        "mean_error_success": 0.5068715858630284,
+        "median_matches": 43.5,
+        "mean_match_precision": 0.9674934292488945,
+        "median_ransac_inlier_ratio": 0.9819805194805195,
+        "median_time_ms": 97.13060000012774,
+        "success_by_image": {
+          "astronaut": 1.0,
+          "coffee": 1.0,
+          "rocket": 0.6,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 1.0
+        }
+      },
+      "orb": {
+        "n": 60,
+        "success_rate": 0.6,
+        "median_error_all": 2.057351006445592,
+        "median_error_success": 1.23653225035861,
+        "mean_error_success": 1.3053795371260852,
+        "median_matches": 126.0,
+        "mean_match_precision": 0.8872257433703982,
+        "median_ransac_inlier_ratio": 0.9307950191570882,
+        "median_time_ms": 8.144200000060664,
+        "success_by_image": {
+          "astronaut": 0.6,
+          "coffee": 0.6,
+          "rocket": 0.0,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 0.4
+        }
+      },
+      "sift": {
+        "n": 60,
+        "success_rate": 0.95,
+        "median_error_all": 0.21105218942238896,
+        "median_error_success": 0.20628815221655816,
+        "mean_error_success": 0.31361663929993405,
+        "median_matches": 104.0,
+        "mean_match_precision": 0.9331135390757683,
+        "median_ransac_inlier_ratio": 0.944949494949495,
+        "median_time_ms": 35.18160000021453,
+        "success_by_image": {
+          "astronaut": 1.0,
+          "coffee": 1.0,
+          "rocket": 0.7,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 1.0
+        }
+      },
+      "ours:no_ratio": {
+        "n": 60,
+        "success_rate": 0.9333333333333333,
+        "median_error_all": 0.3239965695598598,
+        "median_error_success": 0.314764269353928,
+        "mean_error_success": 0.4395151343759724,
+        "median_matches": 55.0,
+        "mean_match_precision": 0.9201312407952627,
+        "median_ransac_inlier_ratio": 0.9384241122203968,
+        "median_time_ms": 77.25699999991775,
+        "success_by_image": {
+          "astronaut": 1.0,
+          "coffee": 1.0,
+          "rocket": 0.6,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 1.0
+        }
+      },
+      "ours:no_mutual": {
+        "n": 60,
+        "success_rate": 0.9333333333333333,
+        "median_error_all": 0.3239965695598598,
+        "median_error_success": 0.3130747709952155,
+        "mean_error_success": 0.42891584907198294,
+        "median_matches": 60.0,
+        "mean_match_precision": 0.8878805994985985,
+        "median_ransac_inlier_ratio": 0.9194594594594595,
+        "median_time_ms": 81.39859999937471,
+        "success_by_image": {
+          "astronaut": 1.0,
+          "coffee": 1.0,
+          "rocket": 0.6,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 1.0
+        }
+      },
+      "ours:no_ratio_no_mutual": {
+        "n": 60,
+        "success_rate": 0.9333333333333333,
+        "median_error_all": 0.3326050963976328,
+        "median_error_success": 0.32019922159193454,
+        "mean_error_success": 0.4577451998155158,
+        "median_matches": 88.5,
+        "mean_match_precision": 0.6047295761677733,
+        "median_ransac_inlier_ratio": 0.5911795298522987,
+        "median_time_ms": 93.98605000114912,
+        "success_by_image": {
+          "astronaut": 1.0,
+          "coffee": 1.0,
+          "rocket": 0.6,
+          "hubble_deep_field": 1.0,
+          "immunohistochemistry": 1.0,
+          "camera": 1.0
+        }
+      }
+    },
+    "sweeps": {
+      "noise_sigma": {
+        "0.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3239965695598598,
+            "median_error_success": 0.3130747709952155,
+            "mean_error_success": 0.4248126787892642,
+            "median_matches": 53.5,
+            "mean_match_precision": 0.9697770796437765,
+            "median_ransac_inlier_ratio": 0.9813657407407408,
+            "median_time_ms": 84.28255000035278,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3636278727561143,
+            "median_error_success": 0.3238755785150051,
+            "mean_error_success": 0.5068715858630284,
+            "median_matches": 43.5,
+            "mean_match_precision": 0.9674934292488945,
+            "median_ransac_inlier_ratio": 0.9819805194805195,
+            "median_time_ms": 103.27964999942196,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.6,
+            "median_error_all": 2.057351006445592,
+            "median_error_success": 1.23653225035861,
+            "mean_error_success": 1.3053795371260852,
+            "median_matches": 126.0,
+            "mean_match_precision": 0.8872257433703982,
+            "median_ransac_inlier_ratio": 0.9307950191570882,
+            "median_time_ms": 8.50810000065394,
+            "success_by_image": {
+              "astronaut": 0.6,
+              "coffee": 0.6,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.4
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.21105218942238896,
+            "median_error_success": 0.20628815221655816,
+            "mean_error_success": 0.31361663929993405,
+            "median_matches": 104.0,
+            "mean_match_precision": 0.9331135390757683,
+            "median_ransac_inlier_ratio": 0.944949494949495,
+            "median_time_ms": 36.01594999963709,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "5.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9,
+            "median_error_all": 0.45386055408133985,
+            "median_error_success": 0.4266728448784866,
+            "mean_error_success": 0.5060083966328319,
+            "median_matches": 52.5,
+            "mean_match_precision": 0.9639653325038462,
+            "median_ransac_inlier_ratio": 0.9764673311184939,
+            "median_time_ms": 62.38775000019814,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.4,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9,
+            "median_error_all": 0.5101914452130392,
+            "median_error_success": 0.46775706701128905,
+            "mean_error_success": 0.5718017766202336,
+            "median_matches": 40.0,
+            "mean_match_precision": 0.969450706693056,
+            "median_ransac_inlier_ratio": 0.9858091787439613,
+            "median_time_ms": 86.17159999994328,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.4,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.5,
+            "median_error_all": 3.042534176782926,
+            "median_error_success": 1.460624529072883,
+            "mean_error_success": 1.4765769218264255,
+            "median_matches": 117.0,
+            "mean_match_precision": 0.8858448395245447,
+            "median_ransac_inlier_ratio": 0.9342585478294276,
+            "median_time_ms": 7.937649999803398,
+            "success_by_image": {
+              "astronaut": 0.5,
+              "coffee": 0.5,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.9,
+              "immunohistochemistry": 0.8,
+              "camera": 0.3
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9,
+            "median_error_all": 0.3468472276773672,
+            "median_error_success": 0.3158334125993754,
+            "mean_error_success": 0.4868675215381488,
+            "median_matches": 93.0,
+            "mean_match_precision": 0.8951967248058758,
+            "median_ransac_inlier_ratio": 0.9154443485763589,
+            "median_time_ms": 31.899149999844667,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.9,
+              "rocket": 0.5,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "10.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.8833333333333333,
+            "median_error_all": 0.6301607356811187,
+            "median_error_success": 0.5644406084982383,
+            "mean_error_success": 0.7060171960318092,
+            "median_matches": 49.5,
+            "mean_match_precision": 0.9433374088406661,
+            "median_ransac_inlier_ratio": 0.9625350140056023,
+            "median_time_ms": 63.125599999693804,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.9,
+              "rocket": 0.4,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.8833333333333333,
+            "median_error_all": 0.7559935425490888,
+            "median_error_success": 0.6215310352000716,
+            "mean_error_success": 0.7874158107497061,
+            "median_matches": 34.5,
+            "mean_match_precision": 0.936252614280647,
+            "median_ransac_inlier_ratio": 0.9636363636363636,
+            "median_time_ms": 78.86055000017222,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.3,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.43333333333333335,
+            "median_error_all": 3.7256299212545834,
+            "median_error_success": 1.4963767322758803,
+            "mean_error_success": 1.6336944026158098,
+            "median_matches": 99.5,
+            "mean_match_precision": 0.8729663079881278,
+            "median_ransac_inlier_ratio": 0.9112394957983193,
+            "median_time_ms": 7.6393500003177905,
+            "success_by_image": {
+              "astronaut": 0.3,
+              "coffee": 0.5,
+              "rocket": 0.1,
+              "hubble_deep_field": 0.7,
+              "immunohistochemistry": 0.7,
+              "camera": 0.3
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.85,
+            "median_error_all": 0.6529254106737592,
+            "median_error_success": 0.4798786815131313,
+            "mean_error_success": 0.7775178072092302,
+            "median_matches": 87.5,
+            "mean_match_precision": 0.8585118604527513,
+            "median_ransac_inlier_ratio": 0.8603896103896104,
+            "median_time_ms": 30.523850000463426,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.9,
+              "rocket": 0.2,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "20.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.8333333333333334,
+            "median_error_all": 1.1225524117843675,
+            "median_error_success": 0.8367287926072015,
+            "mean_error_success": 1.0289185918307504,
+            "median_matches": 45.0,
+            "mean_match_precision": 0.8680025889378932,
+            "median_ransac_inlier_ratio": 0.911527514231499,
+            "median_time_ms": 70.11204999980691,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.7,
+              "rocket": 0.3,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.7833333333333333,
+            "median_error_all": 1.1365558407692895,
+            "median_error_success": 0.9938240293063088,
+            "mean_error_success": 1.0327692205622716,
+            "median_matches": 31.0,
+            "mean_match_precision": 0.8405488675535152,
+            "median_ransac_inlier_ratio": 0.872983870967742,
+            "median_time_ms": 97.28910000012547,
+            "success_by_image": {
+              "astronaut": 0.9,
+              "coffee": 0.7,
+              "rocket": 0.1,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.26666666666666666,
+            "median_error_all": 5.262909065152014,
+            "median_error_success": 1.9625594761056173,
+            "mean_error_success": 2.047503369696332,
+            "median_matches": 79.0,
+            "mean_match_precision": 0.8068356387611697,
+            "median_ransac_inlier_ratio": 0.850531914893617,
+            "median_time_ms": 8.621000000857748,
+            "success_by_image": {
+              "astronaut": 0.3,
+              "coffee": 0.1,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.4,
+              "immunohistochemistry": 0.7,
+              "camera": 0.1
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.7833333333333333,
+            "median_error_all": 1.2716825687668483,
+            "median_error_success": 1.0408758831267433,
+            "mean_error_success": 1.1435188989240885,
+            "median_matches": 66.0,
+            "mean_match_precision": 0.7831806730753819,
+            "median_ransac_inlier_ratio": 0.8220211161387632,
+            "median_time_ms": 31.272299999727693,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.8,
+              "rocket": 0.1,
+              "hubble_deep_field": 0.9,
+              "immunohistochemistry": 1.0,
+              "camera": 0.9
+            }
+          }
+        }
+      },
+      "overlap": {
+        "0.9": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9666666666666667,
+            "median_error_all": 0.22463288576787022,
+            "median_error_success": 0.21249106914288557,
+            "mean_error_success": 0.3317690753606312,
+            "median_matches": 69.5,
+            "mean_match_precision": 0.9844798522888948,
+            "median_ransac_inlier_ratio": 1.0,
+            "median_time_ms": 63.83344999903784,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.8,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.23557377608629287,
+            "median_error_success": 0.22235212976709212,
+            "mean_error_success": 0.3067408187849692,
+            "median_matches": 59.0,
+            "mean_match_precision": 0.9853676627366462,
+            "median_ransac_inlier_ratio": 1.0,
+            "median_time_ms": 81.91829999941547,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.7666666666666667,
+            "median_error_all": 1.1087578583251378,
+            "median_error_success": 0.8965387990091642,
+            "mean_error_success": 0.999567912257656,
+            "median_matches": 196.5,
+            "mean_match_precision": 0.9384161484153621,
+            "median_ransac_inlier_ratio": 0.9489986127969481,
+            "median_time_ms": 7.93474999954924,
+            "success_by_image": {
+              "astronaut": 0.7,
+              "coffee": 0.9,
+              "rocket": 0.2,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.8
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9666666666666667,
+            "median_error_all": 0.1847771632770239,
+            "median_error_success": 0.1795160627918451,
+            "mean_error_success": 0.26574566044430126,
+            "median_matches": 115.0,
+            "mean_match_precision": 0.9500495078326944,
+            "median_ransac_inlier_ratio": 0.9565648138492022,
+            "median_time_ms": 33.06720000000496,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.8,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "0.7": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3239965695598598,
+            "median_error_success": 0.3130747709952155,
+            "mean_error_success": 0.4248126787892642,
+            "median_matches": 53.5,
+            "mean_match_precision": 0.9697770796437765,
+            "median_ransac_inlier_ratio": 0.9813657407407408,
+            "median_time_ms": 61.45935000040481,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3636278727561143,
+            "median_error_success": 0.3238755785150051,
+            "mean_error_success": 0.5068715858630284,
+            "median_matches": 43.5,
+            "mean_match_precision": 0.9674934292488945,
+            "median_ransac_inlier_ratio": 0.9819805194805195,
+            "median_time_ms": 79.73275000040303,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.6,
+            "median_error_all": 2.057351006445592,
+            "median_error_success": 1.23653225035861,
+            "mean_error_success": 1.3053795371260852,
+            "median_matches": 126.0,
+            "mean_match_precision": 0.8872257433703982,
+            "median_ransac_inlier_ratio": 0.9307950191570882,
+            "median_time_ms": 7.19680000020162,
+            "success_by_image": {
+              "astronaut": 0.6,
+              "coffee": 0.6,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.4
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.21105218942238896,
+            "median_error_success": 0.20628815221655816,
+            "mean_error_success": 0.31361663929993405,
+            "median_matches": 104.0,
+            "mean_match_precision": 0.9331135390757683,
+            "median_ransac_inlier_ratio": 0.944949494949495,
+            "median_time_ms": 35.00214999985474,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "0.5": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.8333333333333334,
+            "median_error_all": 0.7731259019042958,
+            "median_error_success": 0.6375891731686839,
+            "mean_error_success": 0.8544301884793235,
+            "median_matches": 40.0,
+            "mean_match_precision": 0.9221952103202731,
+            "median_ransac_inlier_ratio": 0.95,
+            "median_time_ms": 71.59320000118896,
+            "success_by_image": {
+              "astronaut": 0.9,
+              "coffee": 1.0,
+              "rocket": 0.2,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.9
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.8,
+            "median_error_all": 0.9812048478868987,
+            "median_error_success": 0.5854940501648923,
+            "mean_error_success": 0.898778321927551,
+            "median_matches": 29.0,
+            "mean_match_precision": 0.8997762579603672,
+            "median_ransac_inlier_ratio": 0.945054945054945,
+            "median_time_ms": 93.67329999986396,
+            "success_by_image": {
+              "astronaut": 0.9,
+              "coffee": 0.8,
+              "rocket": 0.2,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.9
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.3,
+            "median_error_all": 5.353318246469179,
+            "median_error_success": 1.7112730189553094,
+            "mean_error_success": 1.7261494897626344,
+            "median_matches": 56.5,
+            "mean_match_precision": 0.7668155447175574,
+            "median_ransac_inlier_ratio": 0.8624070317782285,
+            "median_time_ms": 7.911149999927147,
+            "success_by_image": {
+              "astronaut": 0.4,
+              "coffee": 0.2,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.6,
+              "immunohistochemistry": 0.4,
+              "camera": 0.2
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.8666666666666667,
+            "median_error_all": 0.4128520605332245,
+            "median_error_success": 0.3067294478593444,
+            "mean_error_success": 0.5578216823832912,
+            "median_matches": 73.5,
+            "mean_match_precision": 0.9018544495457266,
+            "median_ransac_inlier_ratio": 0.9142682180036742,
+            "median_time_ms": 34.37394999946264,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.8,
+              "rocket": 0.4,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "0.3": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.5333333333333333,
+            "median_error_all": 2.405782948817662,
+            "median_error_success": 0.9495608715751869,
+            "mean_error_success": 1.0830983871799174,
+            "median_matches": 23.5,
+            "mean_match_precision": 0.7480689544259889,
+            "median_ransac_inlier_ratio": 0.8461538461538461,
+            "median_time_ms": 72.94644999910815,
+            "success_by_image": {
+              "astronaut": 0.8,
+              "coffee": 0.1,
+              "rocket": 0.1,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 0.9,
+              "camera": 0.3
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.5333333333333333,
+            "median_error_all": 2.604828973906312,
+            "median_error_success": 1.4578872138131598,
+            "mean_error_success": 1.5247282122773012,
+            "median_matches": 17.0,
+            "mean_match_precision": 0.7144968756426896,
+            "median_ransac_inlier_ratio": 0.8518518518518519,
+            "median_time_ms": 86.45639999940613,
+            "success_by_image": {
+              "astronaut": 0.9,
+              "coffee": 0.1,
+              "rocket": 0.1,
+              "hubble_deep_field": 0.8,
+              "immunohistochemistry": 1.0,
+              "camera": 0.3
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.0,
+            "median_error_all": 218.7831731452854,
+            "median_error_success": null,
+            "mean_error_success": null,
+            "median_matches": 15.0,
+            "mean_match_precision": 0.38994836836559454,
+            "median_ransac_inlier_ratio": 0.5259259259259259,
+            "median_time_ms": 9.109250000619795,
+            "success_by_image": {
+              "astronaut": 0.0,
+              "coffee": 0.0,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.0,
+              "immunohistochemistry": 0.0,
+              "camera": 0.0
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.7,
+            "median_error_all": 1.0273144255699052,
+            "median_error_success": 0.7914986994842206,
+            "mean_error_success": 0.896237227979834,
+            "median_matches": 43.0,
+            "mean_match_precision": 0.833377651462041,
+            "median_ransac_inlier_ratio": 0.8681318681318682,
+            "median_time_ms": 36.49665000011737,
+            "success_by_image": {
+              "astronaut": 0.9,
+              "coffee": 0.4,
+              "rocket": 0.1,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.8
+            }
+          }
+        }
+      },
+      "rho": {
+        "8.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9166666666666666,
+            "median_error_all": 0.2919819899812648,
+            "median_error_success": 0.27631887592995985,
+            "mean_error_success": 0.33388818848159024,
+            "median_matches": 53.5,
+            "mean_match_precision": 0.9732004375710089,
+            "median_ransac_inlier_ratio": 0.9909444913853276,
+            "median_time_ms": 89.91040000091743,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.5,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9166666666666666,
+            "median_error_all": 0.2975742080358803,
+            "median_error_success": 0.2825311769395547,
+            "mean_error_success": 0.36479869361634526,
+            "median_matches": 43.0,
+            "mean_match_precision": 0.971920657524488,
+            "median_ransac_inlier_ratio": 0.9863479638430714,
+            "median_time_ms": 100.36279999985709,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.5,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.6333333333333333,
+            "median_error_all": 1.7273149085776924,
+            "median_error_success": 1.3604718451401139,
+            "mean_error_success": 1.3347088991824136,
+            "median_matches": 133.5,
+            "mean_match_precision": 0.8888671958934851,
+            "median_ransac_inlier_ratio": 0.9398190045248869,
+            "median_time_ms": 8.272650000435533,
+            "success_by_image": {
+              "astronaut": 0.5,
+              "coffee": 0.5,
+              "rocket": 0.1,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.7
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9666666666666667,
+            "median_error_all": 0.18955363789962862,
+            "median_error_success": 0.17951558342022467,
+            "mean_error_success": 0.37378000786428517,
+            "median_matches": 102.0,
+            "mean_match_precision": 0.9429590358419957,
+            "median_ransac_inlier_ratio": 0.9543369474562136,
+            "median_time_ms": 40.89835000013409,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.8,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "16.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3239965695598598,
+            "median_error_success": 0.3130747709952155,
+            "mean_error_success": 0.4248126787892642,
+            "median_matches": 53.5,
+            "mean_match_precision": 0.9697770796437765,
+            "median_ransac_inlier_ratio": 0.9813657407407408,
+            "median_time_ms": 90.80720000019937,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3636278727561143,
+            "median_error_success": 0.3238755785150051,
+            "mean_error_success": 0.5068715858630284,
+            "median_matches": 43.5,
+            "mean_match_precision": 0.9674934292488945,
+            "median_ransac_inlier_ratio": 0.9819805194805195,
+            "median_time_ms": 101.80729999956384,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.6,
+            "median_error_all": 2.057351006445592,
+            "median_error_success": 1.23653225035861,
+            "mean_error_success": 1.3053795371260852,
+            "median_matches": 126.0,
+            "mean_match_precision": 0.8872257433703982,
+            "median_ransac_inlier_ratio": 0.9307950191570882,
+            "median_time_ms": 7.20524999906047,
+            "success_by_image": {
+              "astronaut": 0.6,
+              "coffee": 0.6,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.4
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.21105218942238896,
+            "median_error_success": 0.20628815221655816,
+            "mean_error_success": 0.31361663929993405,
+            "median_matches": 104.0,
+            "mean_match_precision": 0.9331135390757683,
+            "median_ransac_inlier_ratio": 0.944949494949495,
+            "median_time_ms": 36.859450000520155,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "32.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9,
+            "median_error_all": 0.5251464039281806,
+            "median_error_success": 0.4212424552151267,
+            "mean_error_success": 0.6570205840180106,
+            "median_matches": 45.5,
+            "mean_match_precision": 0.9540883393858357,
+            "median_ransac_inlier_ratio": 0.9723493516399695,
+            "median_time_ms": 71.08140000127605,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.4,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.8666666666666667,
+            "median_error_all": 0.5556859607374889,
+            "median_error_success": 0.45315345883543956,
+            "mean_error_success": 0.5895025744122817,
+            "median_matches": 33.5,
+            "mean_match_precision": 0.9580838142909601,
+            "median_ransac_inlier_ratio": 0.9705627705627706,
+            "median_time_ms": 95.81679999973858,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.2,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.5166666666666667,
+            "median_error_all": 2.656300920280219,
+            "median_error_success": 1.4762568556847737,
+            "mean_error_success": 1.4814631710122135,
+            "median_matches": 110.0,
+            "mean_match_precision": 0.8520374127793182,
+            "median_ransac_inlier_ratio": 0.9248655913978494,
+            "median_time_ms": 8.220600000640843,
+            "success_by_image": {
+              "astronaut": 0.3,
+              "coffee": 0.3,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.5
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9,
+            "median_error_all": 0.363703183552729,
+            "median_error_success": 0.33001716478591847,
+            "mean_error_success": 0.5102584426757505,
+            "median_matches": 97.0,
+            "mean_match_precision": 0.9196776532638112,
+            "median_ransac_inlier_ratio": 0.9428620877219007,
+            "median_time_ms": 38.48010000001523,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.9,
+              "rocket": 0.5,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "48.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.8166666666666667,
+            "median_error_all": 0.8849499279001509,
+            "median_error_success": 0.6789970966883089,
+            "mean_error_success": 0.8172693877854822,
+            "median_matches": 37.0,
+            "mean_match_precision": 0.9303049321672662,
+            "median_ransac_inlier_ratio": 0.9565217391304348,
+            "median_time_ms": 66.43200000053184,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.9,
+              "rocket": 0.1,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 0.9,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.7666666666666667,
+            "median_error_all": 0.8702349037949739,
+            "median_error_success": 0.63801210871101,
+            "mean_error_success": 0.7877760454096666,
+            "median_matches": 26.5,
+            "mean_match_precision": 0.9318640578254336,
+            "median_ransac_inlier_ratio": 0.9534632034632035,
+            "median_time_ms": 88.32204999998794,
+            "success_by_image": {
+              "astronaut": 0.8,
+              "coffee": 0.9,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 0.9,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.4166666666666667,
+            "median_error_all": 3.763622966531173,
+            "median_error_success": 1.6694116933922987,
+            "mean_error_success": 1.6245045005967296,
+            "median_matches": 84.0,
+            "mean_match_precision": 0.842070898772397,
+            "median_ransac_inlier_ratio": 0.8957287933094384,
+            "median_time_ms": 8.83619999876828,
+            "success_by_image": {
+              "astronaut": 0.2,
+              "coffee": 0.3,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.7,
+              "immunohistochemistry": 0.6,
+              "camera": 0.7
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.85,
+            "median_error_all": 0.5840996879985831,
+            "median_error_success": 0.480887575662741,
+            "mean_error_success": 0.7219189929744516,
+            "median_matches": 84.0,
+            "mean_match_precision": 0.8922910358626912,
+            "median_ransac_inlier_ratio": 0.9173497267759563,
+            "median_time_ms": 35.22250000060012,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 0.7,
+              "rocket": 0.4,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        }
+      },
+      "rotation_deg": {
+        "0.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3239965695598598,
+            "median_error_success": 0.3130747709952155,
+            "mean_error_success": 0.4248126787892642,
+            "median_matches": 53.5,
+            "mean_match_precision": 0.9697770796437765,
+            "median_ransac_inlier_ratio": 0.9813657407407408,
+            "median_time_ms": 62.40135000098235,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3636278727561143,
+            "median_error_success": 0.3238755785150051,
+            "mean_error_success": 0.5068715858630284,
+            "median_matches": 43.5,
+            "mean_match_precision": 0.9674934292488945,
+            "median_ransac_inlier_ratio": 0.9819805194805195,
+            "median_time_ms": 90.20480000071984,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.6,
+            "median_error_all": 2.057351006445592,
+            "median_error_success": 1.23653225035861,
+            "mean_error_success": 1.3053795371260852,
+            "median_matches": 126.0,
+            "mean_match_precision": 0.8872257433703982,
+            "median_ransac_inlier_ratio": 0.9307950191570882,
+            "median_time_ms": 8.110149999993155,
+            "success_by_image": {
+              "astronaut": 0.6,
+              "coffee": 0.6,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.4
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.21105218942238896,
+            "median_error_success": 0.20628815221655816,
+            "mean_error_success": 0.31361663929993405,
+            "median_matches": 104.0,
+            "mean_match_precision": 0.9331135390757683,
+            "median_ransac_inlier_ratio": 0.944949494949495,
+            "median_time_ms": 36.371750000398606,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "10.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.36118820571813254,
+            "median_error_success": 0.3489915841663774,
+            "mean_error_success": 0.4408388722857232,
+            "median_matches": 45.5,
+            "mean_match_precision": 0.9484663280003502,
+            "median_ransac_inlier_ratio": 0.9711157455683004,
+            "median_time_ms": 60.08215000019845,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3364196049662987,
+            "median_error_success": 0.32331488048867874,
+            "mean_error_success": 0.4766984502897424,
+            "median_matches": 42.0,
+            "mean_match_precision": 0.9707923996965949,
+            "median_ransac_inlier_ratio": 0.9819688109161793,
+            "median_time_ms": 83.99779999945167,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.55,
+            "median_error_all": 2.6403913872767806,
+            "median_error_success": 1.737929233802571,
+            "mean_error_success": 1.67907955737166,
+            "median_matches": 120.5,
+            "mean_match_precision": 0.8915684906434083,
+            "median_ransac_inlier_ratio": 0.9290561769511122,
+            "median_time_ms": 8.478350000586943,
+            "success_by_image": {
+              "astronaut": 0.3,
+              "coffee": 0.7,
+              "rocket": 0.2,
+              "hubble_deep_field": 0.9,
+              "immunohistochemistry": 0.9,
+              "camera": 0.3
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9666666666666667,
+            "median_error_all": 0.24899790078302295,
+            "median_error_success": 0.23408085882450536,
+            "mean_error_success": 0.49512934601134967,
+            "median_matches": 107.5,
+            "mean_match_precision": 0.9261792839782383,
+            "median_ransac_inlier_ratio": 0.9475108225108225,
+            "median_time_ms": 36.659650000729016,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.8,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "20.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.6333333333333333,
+            "median_error_all": 1.229991890607188,
+            "median_error_success": 0.5331943161091979,
+            "mean_error_success": 0.722137387446476,
+            "median_matches": 12.5,
+            "mean_match_precision": 0.703660510376301,
+            "median_ransac_inlier_ratio": 0.7712418300653594,
+            "median_time_ms": 59.24605000018346,
+            "success_by_image": {
+              "astronaut": 0.7,
+              "coffee": 0.6,
+              "rocket": 0.0,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 0.9,
+              "camera": 0.6
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9166666666666666,
+            "median_error_all": 0.3590340383915281,
+            "median_error_success": 0.32913850492665864,
+            "mean_error_success": 0.4667104764307172,
+            "median_matches": 45.0,
+            "mean_match_precision": 0.9747437770463836,
+            "median_ransac_inlier_ratio": 0.9802707930367505,
+            "median_time_ms": 75.20339999973658,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.5,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.5333333333333333,
+            "median_error_all": 2.6096930117695374,
+            "median_error_success": 1.4969205225292446,
+            "mean_error_success": 1.4456847875671452,
+            "median_matches": 127.5,
+            "mean_match_precision": 0.9010830029207376,
+            "median_ransac_inlier_ratio": 0.9342787215663692,
+            "median_time_ms": 8.260300000074494,
+            "success_by_image": {
+              "astronaut": 0.4,
+              "coffee": 0.3,
+              "rocket": 0.1,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 0.4
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.95,
+            "median_error_all": 0.27037810496933096,
+            "median_error_success": 0.26116715883559927,
+            "mean_error_success": 0.43149107220591215,
+            "median_matches": 105.0,
+            "mean_match_precision": 0.9266768043441765,
+            "median_ransac_inlier_ratio": 0.9441346696781479,
+            "median_time_ms": 35.03534999981639,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.7,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "45.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.0,
+            "median_error_all": 281.5994383645127,
+            "median_error_success": null,
+            "mean_error_success": null,
+            "median_matches": 6.0,
+            "mean_match_precision": 0.012927720107650904,
+            "median_ransac_inlier_ratio": 0.5714285714285714,
+            "median_time_ms": 65.70304999968357,
+            "success_by_image": {
+              "astronaut": 0.0,
+              "coffee": 0.0,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.0,
+              "immunohistochemistry": 0.0,
+              "camera": 0.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9166666666666666,
+            "median_error_all": 0.38303808049851235,
+            "median_error_success": 0.35629319913045077,
+            "mean_error_success": 0.4741762971761599,
+            "median_matches": 45.0,
+            "mean_match_precision": 0.9719910843312476,
+            "median_ransac_inlier_ratio": 0.9763764880952381,
+            "median_time_ms": 91.02754999912577,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.5,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.45,
+            "median_error_all": 3.243121756037424,
+            "median_error_success": 1.3448668088828337,
+            "mean_error_success": 1.5885841558119222,
+            "median_matches": 140.0,
+            "mean_match_precision": 0.9189744551982361,
+            "median_ransac_inlier_ratio": 0.9252534120839653,
+            "median_time_ms": 9.040550000463554,
+            "success_by_image": {
+              "astronaut": 0.4,
+              "coffee": 0.3,
+              "rocket": 0.1,
+              "hubble_deep_field": 0.8,
+              "immunohistochemistry": 0.8,
+              "camera": 0.3
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9666666666666667,
+            "median_error_all": 0.3552191919095344,
+            "median_error_success": 0.3445201217585846,
+            "mean_error_success": 0.5313251551823476,
+            "median_matches": 114.5,
+            "mean_match_precision": 0.9430993110483974,
+            "median_ransac_inlier_ratio": 0.9461273353890803,
+            "median_time_ms": 35.60170000037033,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.8,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        },
+        "90.0": {
+          "ours": {
+            "n": 60,
+            "success_rate": 0.0,
+            "median_error_all": 241.10867396695326,
+            "median_error_success": null,
+            "mean_error_success": null,
+            "median_matches": 5.0,
+            "mean_match_precision": 0.016123835154977024,
+            "median_ransac_inlier_ratio": 0.5714285714285714,
+            "median_time_ms": 60.88705000001937,
+            "success_by_image": {
+              "astronaut": 0.0,
+              "coffee": 0.0,
+              "rocket": 0.0,
+              "hubble_deep_field": 0.0,
+              "immunohistochemistry": 0.0,
+              "camera": 0.0
+            }
+          },
+          "ours_oriented": {
+            "n": 60,
+            "success_rate": 0.9333333333333333,
+            "median_error_all": 0.3448146761961298,
+            "median_error_success": 0.3230697206523938,
+            "mean_error_success": 0.41334826001560426,
+            "median_matches": 46.0,
+            "mean_match_precision": 0.9720499148355415,
+            "median_ransac_inlier_ratio": 0.9845446950710108,
+            "median_time_ms": 78.10425000025134,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.6,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          },
+          "orb": {
+            "n": 60,
+            "success_rate": 0.5666666666666667,
+            "median_error_all": 2.6455226578051,
+            "median_error_success": 1.7999779123506325,
+            "mean_error_success": 1.7420698345195202,
+            "median_matches": 122.5,
+            "mean_match_precision": 0.878285828520936,
+            "median_ransac_inlier_ratio": 0.92619825708061,
+            "median_time_ms": 7.383699999991222,
+            "success_by_image": {
+              "astronaut": 0.5,
+              "coffee": 0.5,
+              "rocket": 0.2,
+              "hubble_deep_field": 0.9,
+              "immunohistochemistry": 1.0,
+              "camera": 0.3
+            }
+          },
+          "sift": {
+            "n": 60,
+            "success_rate": 0.9666666666666667,
+            "median_error_all": 0.5731673342456457,
+            "median_error_success": 0.5677568024649465,
+            "mean_error_success": 0.7468023223558061,
+            "median_matches": 101.0,
+            "mean_match_precision": 0.9288352312717553,
+            "median_ransac_inlier_ratio": 0.9413674560733385,
+            "median_time_ms": 32.73350000017672,
+            "success_by_image": {
+              "astronaut": 1.0,
+              "coffee": 1.0,
+              "rocket": 0.8,
+              "hubble_deep_field": 1.0,
+              "immunohistochemistry": 1.0,
+              "camera": 1.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "runtime_s": 464.1,
+  "versions": {
+    "numpy": "2.5.5",
+    "opencv": "5.1.0"
+  }
+}
