@@ -1,0 +1,54 @@
+{
+  "images": [
+    "JDW_9518.jpg",
+    "JDW_9519.jpg",
+    "JDW_9520.jpg"
+  ],
+  "width": 640,
+  "pairs": [
+    {
+      "method": "ours",
+      "pair": [
+        0,
+        1
+      ],
+      "matches": 308,
+      "inliers": 285,
+      "inlier_ratio": 0.9253246753246753,
+      "mean_inlier_reprojection_px": 0.5403535178239742
+    },
+    {
+      "method": "ours",
+      "pair": [
+        1,
+        2
+      ],
+      "matches": 303,
+      "inliers": 293,
+      "inlier_ratio": 0.966996699669967,
+      "mean_inlier_reprojection_px": 0.7249332019914302
+    },
+    {
+      "method": "sift",
+      "pair": [
+        0,
+        1
+      ],
+      "matches": 375,
+      "inliers": 371,
+      "inlier_ratio": 0.9893333333333333,
+      "mean_inlier_reprojection_px": 0.24628451819857555
+    },
+    {
+      "method": "sift",
+      "pair": [
+        1,
+        2
+      ],
+      "matches": 308,
+      "inliers": 306,
+      "inlier_ratio": 0.9935064935064936,
+      "mean_inlier_reprojection_px": 0.3098628580378705
+    }
+  ]
+}

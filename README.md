@@ -27,6 +27,7 @@ This is the second project of a series on classical image processing; the first 
 - **Exact or numerically exact agreement**: Sobel gradients identical to `cv2.Sobel`; the Harris response equals `cv2.cornerHarris` to 2.0e-7 of its maximum (after OpenCV's derivative scaling); the warp equals `cv2.warpPerspective` to 2.0e-5 grey levels on float images.
 - **On 60 image pairs with a known homography**, my pipeline registers **93%** to within 3 px (median corner error **0.31 px**), OpenCV SIFT 95% (0.21 px), OpenCV ORB 60% (1.24 px).
 - **RANSAC holds up to 70% outliers** with every trial correct (100 of 100) and still registers 96 of 100 at 80% outliers, like `cv2.findHomography`. A plain least-squares fit is off by about 59 px with only 20% outliers.
+- **On real handheld photos** (Arches National Park, CC BY 4.0) the same code stitches a three-photo panorama, with 93% and 97% of matches kept as RANSAC inliers.
 - **Failure cases are reported, not hidden**: without an orientation the patch descriptor fails completely at 45° of rotation (0 of 60 pairs) while the oriented version keeps 92%; a mostly-sky image (`rocket`) defeats every method in some pairs; and at 30% overlap my detector falls well behind SIFT (53% vs 70%).
 
 ---
@@ -135,9 +136,18 @@ Three overlapping views of `coffee` (50% overlap, perspective jitter), registere
 
 ![Synthetic panorama](results/figures/07_synthetic_panorama.png)
 
-### Real photos
+### Real photos (qualitative, no ground truth)
 
-A qualitative panorama from my own overlapping phone photos will be added here (`python src/real_panorama.py photo1.jpg photo2.jpg photo3.jpg`); it has no ground truth, so it is reported as matches, inliers and a picture only.
+Three handheld photos from Arches National Park, Utah, by Joshua D. Warner (CC BY 4.0, from the [scikit-image tutorials](https://github.com/scikit-image/skimage-tutorials/tree/main/images/pano), files `JDW_9518`–`JDW_9520`), resized to 640 px wide. Each pair is registered with my pipeline (1,000 Harris corners) and, for comparison, with OpenCV SIFT. Both are chained to the middle photo and stitched with the same warp and feather blending. Numbers from `python src/real_panorama.py`, saved in [`results/real_panorama.json`](results/real_panorama.json):
+
+| Pair | Ours: inliers / matches | Ours: mean inlier reprojection error | SIFT: inliers / matches | SIFT: mean inlier reprojection error |
+|---|---|---|---|---|
+| photo 0 → 1 | 285 / 308 (93%) | 0.54 px | 371 / 375 (99%) | 0.25 px |
+| photo 1 → 2 | 293 / 303 (97%) | 0.72 px | 306 / 308 (99%) | 0.31 px |
+
+Both panoramas line up the rock edges with no visible double edges. What remains visible is **brightness**: the photos were exposed slightly differently, and there are steps in the sky where one photo takes over from the next. Feather blending only softens such steps; gain compensation (Brown & Lowe 2007) would remove them. Reprojection error on inliers is not accuracy against ground truth: it only measures how well the matches agree with the fitted homography.
+
+![Real panorama](results/figures/08_real_panorama.png)
 
 ---
 
@@ -163,7 +173,7 @@ src/
   pipeline.py       our pipeline and the OpenCV ORB / SIFT baselines
   experiments.py    parts A and B of the evaluation -> results/experiments.json
   figures.py        figures 01-07 -> results/figures, results/checks.json
-  real_panorama.py  panorama from real photos (figure 08)
+  real_panorama.py  panorama from real photos -> figure 08, results/real_panorama.json
 tests/
   test_panorama.py  28 tests: hand-worked cases and comparisons with OpenCV
 results/
@@ -180,9 +190,16 @@ pip install -r requirements.txt
 python -m pytest -q tests           # 28 tests, about 3 s
 python src/experiments.py           # parts A and B, about 8 min on a laptop CPU
 python src/figures.py               # figures 01-07, about 10 s
+
+# real photos (CC BY 4.0, Joshua D. Warner, via the scikit-image tutorials), figure 08
+mkdir -p data/real/arches
+for f in JDW_9518 JDW_9519 JDW_9520; do
+  curl -L -o data/real/arches/$f.jpg "https://raw.githubusercontent.com/scikit-image/skimage-tutorials/main/images/pano/$f.jpg"
+done
+python src/real_panorama.py data/real/arches/JDW_9518.jpg data/real/arches/JDW_9519.jpg data/real/arches/JDW_9520.jpg
 ```
 
-Only the sample images that ship with scikit-image are needed. Run on Python 3.14 (Windows laptop, NumPy 2.5, OpenCV 5.1); CI runs the tests on 3.12 and 3.14. Dependencies: NumPy, OpenCV (headless, for comparison and for rendering the ground-truth views), scikit-image (sample images), Matplotlib, pytest.
+Figures 01–07 need only the sample images that ship with scikit-image; figure 08 needs the three photos downloaded above (not stored in this repository). Run on Python 3.14 (Windows laptop, NumPy 2.5, OpenCV 5.1); CI runs the tests on 3.12 and 3.14. Dependencies: NumPy, OpenCV (headless, for comparison and for rendering the ground-truth views), scikit-image (sample images), Matplotlib, pytest.
 
 ## Limitations
 
@@ -204,7 +221,8 @@ Only the sample images that ship with scikit-image are needed. Run on Python 3.1
 7. M. A. Fischler, R. C. Bolles. Random sample consensus. *Communications of the ACM*, 24(6), 1981.
 8. M. Brown, D. G. Lowe. Automatic panoramic image stitching using invariant features. *IJCV*, 74(1), 2007.
 9. D. DeTone, T. Malisiewicz, A. Rabinovich. Deep image homography estimation. *arXiv:1606.03798*, 2016. (Corner-perturbation generator for ground-truth pairs.)
-10. R. Szeliski. *Computer Vision: Algorithms and Applications*, 2nd ed. Springer, 2022.
+10. J. D. Warner. Arches National Park photographs (`JDW_9518`–`JDW_9520`), CC BY 4.0, in the scikit-image tutorials repository, 2014. (Real photos in figure 08.)
+11. R. Szeliski. *Computer Vision: Algorithms and Applications*, 2nd ed. Springer, 2022.
 
 ## Author
 
